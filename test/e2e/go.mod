@@ -33,6 +33,7 @@ replace (
 )
 
 require (
+	github.com/docker/distribution v2.8.2-beta.1+incompatible // indirect
 	github.com/google/go-cmp v0.5.5
 	github.com/onsi/ginkgo v1.14.0
 	github.com/onsi/gomega v1.10.1
